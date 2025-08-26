@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import styled from "styled-components";
-import Logo from "../assets/logo.svg";
+import Logo from "../assets/logo.png";
+import Logout from "./Logout";
 
 export default function Contacts({ contacts, changeChat }) {
   const [currentUserName, setCurrentUserName] = useState(undefined);
@@ -23,7 +24,7 @@ export default function Contacts({ contacts, changeChat }) {
         <Container>
           <div className="brand">
             <img src={Logo} alt="logo" />
-            <h3>snappy</h3>
+            <h3>BakBak</h3>
           </div>
           <div className="contacts">
             {contacts.map((contact, index) => {
@@ -57,6 +58,7 @@ export default function Contacts({ contacts, changeChat }) {
             </div>
             <div className="username">
               <h2>{currentUserName}</h2>
+            {/* <Logout/> */}
             </div>
           </div>
         </Container>
@@ -68,7 +70,8 @@ const Container = styled.div`
   display: grid;
   grid-template-rows: 10% 75% 15%;
   overflow: hidden;
-  background-color: #080420;
+  background-color: #ffffff;
+ 
   .brand {
     display: flex;
     align-items: center;
@@ -78,7 +81,7 @@ const Container = styled.div`
       height: 2rem;
     }
     h3 {
-      color: white;
+      color: red;
       text-transform: uppercase;
     }
   }
@@ -97,11 +100,11 @@ const Container = styled.div`
       }
     }
     .contact {
-      background-color: #ffffff34;
-      min-height: 5rem;
+      background-color: #ec0f0f34;
+      // min-height: 5rem;
       cursor: pointer;
       width: 90%;
-      border-radius: 0.2rem;
+      border-radius: 1rem;
       padding: 0.4rem;
       display: flex;
       gap: 1rem;
@@ -114,30 +117,34 @@ const Container = styled.div`
       }
       .username {
         h3 {
-          color: white;
+          color: black;
+         
         }
       }
     }
     .selected {
-      background-color: #9a86f3;
+      background-color: #e3e0edff;
+     
     }
   }
 
   .current-user {
-    background-color: #0d0d30;
+    background-color: #3dae99ff;
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 2rem;
+    height:4rem;
     .avatar {
       img {
-        height: 4rem;
+        height: 3rem;
         max-inline-size: 100%;
       }
     }
     .username {
       h2 {
         color: white;
+        
       }
     }
     @media screen and (min-width: 720px) and (max-width: 1080px) {

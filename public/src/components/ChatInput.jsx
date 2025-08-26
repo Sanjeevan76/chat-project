@@ -51,8 +51,9 @@ export default function ChatInput({ handleSendMsg }) {
 const Container = styled.div`
   display: grid;
   align-items: center;
+  
   grid-template-columns: 5% 95%;
-  background-color: #080420;
+  background-color: #2e1d7aff;
   padding: 0 2rem;
   @media screen and (min-width: 720px) and (max-width: 1080px) {
     padding: 0 1rem;
@@ -101,6 +102,7 @@ const Container = styled.div`
   .input-container {
     width: 100%;
     border-radius: 2rem;
+    border:2px solid green;
     display: flex;
     align-items: center;
     gap: 2rem;
